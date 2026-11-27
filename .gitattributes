@@ -1,0 +1,4 @@
+*.mat binary
+*.m -text
+*.md text eol=lf
+*.cff text eol=lf

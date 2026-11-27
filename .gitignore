@@ -1,0 +1,6 @@
+*.asv
+*.m~
+*.mex*
+.DS_Store
+/results/
+/validation_logs/
